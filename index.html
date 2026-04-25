@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fleves | Soluções Tecnológicas Profissionais</title>
+
+    <!-- SEO -->
+    <meta name="description"
+        content="Fleves - Empresa de tecnologia especializada em desenvolvimento de sistemas, redes de computadores e soluções digitais em Angola.">
+    <meta name="keywords" content="Fleves, sistemas, websites, redes, tecnologia, Angola, desenvolvimento web">
+    <meta name="author" content="Fleves">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <h2>Fleves</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">Sobre</a>
+            <a href="#services">Serviços</a>
+            <a href="#projects">Projetos</a>
+            <a href="#contact">Contato</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <h1>Transformamos ideias em <span>soluções digitais</span></h1>
+        <p>Desenvolvimento de sistemas, websites e redes de computadores com qualidade profissional para empresas
+            modernas.</p>
+        <button class="btn" onclick="scrollTo('contact')">Solicitar serviço</button>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <h2>Sobre a Fleves</h2>
+        <p style="max-width:700px;color:#94a3b8;margin-top:15px;">
+            A Fleves é uma empresa de tecnologia focada em soluções digitais, desenvolvimento de sistemas e suporte
+            técnico para empresas em Angola.
+        </p>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <h2>Serviços</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Websites</h3>
+                <p>Sites modernos e responsivos para empresas.</p>
+            </div>
+            <div class="card">
+                <h3>Sistemas</h3>
+                <p>Soluções completas de gestão e automação.</p>
+            </div>
+            <div class="card">
+                <h3>Redes</h3>
+                <p>Instalação e configuração de redes profissionais.</p>
+            </div>
+            <div class="card">
+                <h3>Suporte</h3>
+                <p>Assistência técnica rápida e eficiente.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <h2>Projetos</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Sistema de Inventário de Equipamentos de TI (SIETI)</h3>
+                <p>Sistema completo de gestão e controle de equipamentos informáticos.</p>
+            </div>
+            <div class="card">
+                <h3>Sistema de Gestão de Recursos Humanos (SGRH)</h3>
+                <p>Sistema que visa melhorar o recrutamento e seleção de funcionários, avaliar habilidades e aptidões de
+                    novos empregados.
+                </p>
+            </div>
+            <div class="card">
+                <h3>Fleves Platform</h3>
+                <p>Ecossistema de serviços digitais (ainda em construção!).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contato</h2>
+        <input placeholder="Nome">
+        <input placeholder="Email">
+        <textarea rows="4" placeholder="Mensagem"></textarea>
+        <button class="btn">Enviar</button>
+    </section>
+
+    <footer>
+        © 2026 Fleves - Todos os direitos reservados
+    </footer>
+
+    <!-- WhatsApp -->
+    <a class="whatsapp" href="https://wa.me/244950620392" target="_blank">WhatsApp</a>
+
+    <script>
+        function scrollTo(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // scroll animation
+        const cards = document.querySelectorAll('.card');
+        window.addEventListener('scroll', () => {
+            cards.forEach(card => {
+                const rect = card.getBoundingClientRect().top;
+                if (rect < window.innerHeight - 100) {
+                    card.classList.add('show');
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
